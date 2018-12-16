@@ -1,9 +1,9 @@
-Welcome to the UCI Schedule Assistant Wiki.
+_Welcome to the UCI Schedule Assistant Wiki._
 
-Python Ver: 3.7
+**Python Ver:** 3.7
 
-Used Builtin Standard Libraries:
+**Used Builtin Standard Libraries:**
 * 
 
-Used External Libraries:
+**Used External Libraries:**
 * bs4 (beautifulsoup4)
