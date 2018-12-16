@@ -1,6 +1,7 @@
 _Welcome to the UCI Schedule Assistant Wiki._
 
 **Python Ver:** 3.7
+
 **Development IDE:** Pycharm
 
 **Used Builtin Standard Libraries:**
