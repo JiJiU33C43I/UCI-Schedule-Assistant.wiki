@@ -1,4 +1,4 @@
-# Project Coding Standard
+## Here are some of the Coding Standards you should adopt in this project:
 
 
 ### _Creating a new Module in this project_:
