@@ -1,5 +1,4 @@
 # Welcome to the UCI-Schedule-Assistant wiki Home Page
-<br>
 
 ### Table of Contents:
 * [General Wiki](https://github.com/JiJiU33C43I/UCI-Schedule-Assistant/wiki/UCI-Schedule-Assistant-Wiki)
