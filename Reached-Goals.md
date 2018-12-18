@@ -1,3 +1,7 @@
+#### Dec 18th, 2018
+* Solving the main issue of requesting data on schedule of classes
+* Analysis of User Input Data is done and basic frame becomes clear
+
 #### Dec 15th, 2018
 * Setting up the virtual environment
 * Contruct the basic frame of the Course/Lecture/DisLab Classes and select the basic structure of data collection in this project
