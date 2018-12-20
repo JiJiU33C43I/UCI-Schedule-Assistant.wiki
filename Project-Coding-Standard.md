@@ -6,16 +6,23 @@
 ##### course.py #####
 # This is a python module that defines the Course class
 
-# -------------------- IMPORTS START HERE --------------------
+#=================
+#== IMPORTS LIB ==
+#=================
 import urllib.request
-# -------------------- IMPORTS END HERE --------------------
 
-# -------------------- GLOBAL CONSTANTS START HERE --------------------
+#======================
+#== GLOBAL CONSTANTS ==
+#======================
 necessary_global_constant = 10
-# -------------------- GLOBAL CONSTANTS END HERE --------------------
 
+#=================
+#== Source Code ==
+#=================
 
-# -------------------- Source Code --------------------
+#-----------
+#-- PRINT --
+#-----------
 print('This would be the standard way to start a new module in this project')
 ```
 
