@@ -6,24 +6,29 @@
 ##### course.py #####
 # This is a python module that defines the Course class
 
-#=================
-#== IMPORTS LIB ==
-#=================
+#=======================================
+#==            IMPORTS LIB            ==
+#=======================================
 import urllib.request
 
-#======================
-#== GLOBAL CONSTANTS ==
-#======================
-necessary_global_constant = 10
+#=======================================
+#==          GLOBAL CONSTANTS         ==
+#=======================================
+debugging = False
 
-#=================
-#== Source Code ==
-#=================
-
-#-----------
-#-- PRINT --
-#-----------
+#=======================================
+#==            Source Code            ==
+#=======================================
 print('This would be the standard way to start a new module in this project')
+
+
+#=======================================
+#==       DEBUGGING AND TESTING       ==
+#=======================================
+if __name__ == '__main__' and debugging:
+    print("Debugging Nightmares")
+
+
 ```
 
 ### _Coding Standard_
