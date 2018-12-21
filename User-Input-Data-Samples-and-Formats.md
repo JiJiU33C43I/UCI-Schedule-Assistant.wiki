@@ -87,7 +87,7 @@ Search_name | ShowComments
 
 User Selection Option | Search_value 
  ---------- | ---------- 
- This Input Tag is not a selection tag | None 
+ This Input Tag is not a selection tag | "ON" or None 
 
 
 
@@ -100,7 +100,7 @@ Search_name | ShowFinals
 
 User Selection Option | Search_value 
  ---------- | ---------- 
- This Input Tag is not a selection tag | None 
+ This Input Tag is not a selection tag | "ON" or None
 
 
 
