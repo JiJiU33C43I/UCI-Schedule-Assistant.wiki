@@ -13,3 +13,4 @@ _Welcome to the UCI Schedule Assistant Wiki._
 * Pillow - 5.3.0
 * pip - 10.0.1
 * setuptools - 39.1.0
+* lxml - 4.3.2
