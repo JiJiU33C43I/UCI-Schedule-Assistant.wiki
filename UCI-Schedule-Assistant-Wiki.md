@@ -8,9 +8,11 @@ _Welcome to the UCI Schedule Assistant Wiki._
 * urllib
 
 **Used External Libraries:**
-* beautifulsoup4 - 4.6.3
-* bs4 - 0.0.1
-* Pillow - 5.3.0
 * pip - 10.0.1
 * setuptools - 39.1.0
+* bs4 - 0.0.1
+* beautifulsoup4 - 4.7.1
+* soupsieve - 1.8
+* Pillow - 5.4.1
 * lxml - 4.3.2
+
