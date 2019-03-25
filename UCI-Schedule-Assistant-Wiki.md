@@ -6,6 +6,8 @@ _Welcome to the UCI Schedule Assistant Wiki._
 
 **Used Builtin Standard Libraries:**
 * urllib
+* pathlib
+* tkinter/ttk
 
 **Used External Libraries:**
 * pip - 10.0.1
