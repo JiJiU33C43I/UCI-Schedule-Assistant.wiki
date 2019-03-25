@@ -1,3 +1,6 @@
+#### Mar 22nd, 2019
+* UI Development is started.
+
 #### Dec 21st, 2018
 * A web scrape engine has been successfully developed
 * Rapid Prototype of the UI/UX has been started and is currently under progress
