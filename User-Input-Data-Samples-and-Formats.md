@@ -25,7 +25,9 @@ print(easily_readable_page_source);
 
 ## _Search name and Search Value Pair Table:_
 
-The Following Table and Data is automatically generated and created by python using urllib.request and bs4 & BeautifulSoup. Source code can be found in **_src/tools/scrape_search_fields/generate_search_fields.py_**
+The Following Table and Data is automatically generated and created by python using urllib.request and bs4 & BeautifulSoup. Source code can be found in **_src/tools/scrape_search_fields/generate_search_fields_for_wiki.py_** 
+
+**Last Update Date: Mar 26th, 2019**
 
 ***
 ### Term
@@ -34,6 +36,10 @@ Search_name | YearTerm
 
 User Selection Option | Search_value 
  ---------- | ---------- 
+2019  Summer Session 2 | 2019-76 
+2019  10-wk Summer | 2019-39 
+2019  Summer Session 1 | 2019-25 
+2019  Spring Quarter | 2019-14 
 2019  Winter Quarter | 2019-03 
 2018  Fall Quarter | 2018-92 
 2018  Summer Session 2 | 2018-76 
@@ -71,11 +77,7 @@ User Selection Option | Search_value
 2014  Spring Quarter | 2014-14 
 2014  Winter Quarter | 2014-03 
 2013  Fall Quarter | 2013-92 
-2013  Summer Session 2 | 2013-76 
 2013  Summer Qtr (COM) | 2013-51 
-2013  10-wk Summer | 2013-39 
-2013  Summer Session 1 | 2013-25 
-2013  Spring Quarter | 2013-14 
 
 
 <br>
@@ -87,7 +89,7 @@ Search_name | ShowComments
 
 User Selection Option | Search_value 
  ---------- | ---------- 
- This Input Tag is not a selection tag | "ON" or None 
+ This Input Tag is not a selection tag | None 
 
 
 
@@ -100,7 +102,7 @@ Search_name | ShowFinals
 
 User Selection Option | Search_value 
  ---------- | ---------- 
- This Input Tag is not a selection tag | "ON" or None
+ This Input Tag is not a selection tag | None 
 
 
 
@@ -170,6 +172,7 @@ BIOCHEM . . . . Biological Chemistry | BIOCHEM
 BME . . . . . . . . Biomedical Engineering | BME 
 BSEMD . . . . . .Bio Sci & Educational Media Design (until 2017 Wtr) | BSEMD 
 CAMPREC . . . .Campus Recreation | CAMPREC 
+CBE . . . . . . . . Chemical and Biomolecular Engineering (started 2018 Fall) | CBE 
 CBEMS . . . . . .Chemical Engr and Materials Science | CBEMS 
 CEM . . . . . . . . Community and Environmental Medicine | CEM 
 CHC/LAT . . . . . Chicano Latino | CHC/LAT 
@@ -243,7 +246,8 @@ MGMTMBA . . . Management MBA | MGMTMBA
 MGMTPHD . . . .Management PhD | MGMTPHD 
 MIC BIO . . . . . .Microbiology | MIC BIO 
 MOL BIO . . . . . Molecular Biology and Biochemistry | MOL BIO 
-MPAC . . . . . . .Accounting (started 2013 SS1) | MPAC 
+MPAC . . . . . . .Accounting | MPAC 
+MSE . . . . . . . . Materials Science and Engineering (started 2018 Fall) | MSE 
 MUSIC . . . . . . .Music | MUSIC 
 NET SYS . . . . .Networked Systems | NET SYS 
 NEURBIO . . . . .Neurobiology and Behavior | NEURBIO 
