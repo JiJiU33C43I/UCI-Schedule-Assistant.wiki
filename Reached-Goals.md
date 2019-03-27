@@ -3,7 +3,7 @@
 * Start to integrate functionality onto the UI
 
 #### Mar 22nd, 2019
-* UI Development is started.
+* UI Development and Coding is started.
 
 #### Mar 20th, 2019
 * Functionality modules (smtp engine, several scrape engines) are generally completed
