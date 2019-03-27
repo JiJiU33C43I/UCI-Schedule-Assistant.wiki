@@ -1,5 +1,12 @@
+#### Mar 26th, 2019
+* UI Design and UI Coding is generally completed
+* Start to integrate functionality onto the UI
+
 #### Mar 22nd, 2019
 * UI Development is started.
+
+#### Mar 20th, 2019
+* Functionality modules (smtp engine, several scrape engines) are generally completed
 
 #### Dec 21st, 2018
 * A web scrape engine has been successfully developed
