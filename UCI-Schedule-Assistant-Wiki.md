@@ -8,6 +8,12 @@ _Welcome to the UCI Schedule Assistant Wiki._
 * urllib
 * pathlib
 * tkinter/ttk
+* smtplib
+* getpass
+* ssl
+* time
+* threading
+* multiprocessing
 
 **Used External Libraries:**
 * pip - 10.0.1
