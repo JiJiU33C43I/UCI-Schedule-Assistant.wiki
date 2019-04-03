@@ -1,3 +1,6 @@
+#### Apr 3rd, 2019
+* Finish integrating all the technical functionality into the UI (functionality refers to those stated in the initial goal of this project)
+
 #### Mar 26th, 2019
 * UI Design and UI Coding is generally completed
 * Start to integrate functionality onto the UI
